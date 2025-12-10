@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    margin: 10px;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #53708B;
+    padding:  30px;
+    color: white;
+    font-family: Arial, sans-serif;
+   
+}
+.tit{
+    margin-left: 300px;
+}
+ .buton a{
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid white;
+    padding: 5px;
+}
+.container{
+    padding-top: 10px;
+    margin-top: -10px;
+    background-image: url(images/im2.jpg);
+    height: 50vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+    filter: blur(0.5px) brightness();       
+}
+.box{
+    margin-left: 200px;
+    color: #fff;  
+    padding: 70px;   
+}
+ h1{
+      margin:0 0 12px 0;
+      font-family: "Playfair Display", seri
+    }
+    .box a{
+      display:inline-block;
+      text-decoration:none;
+      font-weight:600;
+      padding:12px 22px;
+      background-color: #fff;
+      color: black;
+      border: none;
+      cursor:pointer;  
+      
+    }
+    pre{
+        margin: 50px;
+        font-weight: bold;
+    }
+
+    .principal{
+        display: flex;
+        gap: 50px;
+        color: #fff;
+        justify-content: center;
+        height: 350px;
+        
+    }
+    .box1, .box2, .box3{
+        border: 1px solid black;
+        padding: 10px; 
+       
+        
+    }
+    .box1{
+        align-items: center;
+        text-align: justify;
+        background-image:url(images/im3.jpg);
+        
+    }
+    .box2{
+        align-items: center;
+        text-align: justify;
+        background-image:url(images/im4.jpg);
+    }
+    .box3{
+        align-items: center;
+        text-align: justify;
+        background-image:url(images/im5.jpg);
+    }
+    h2{
+        margin-bottom: 10px;
+        text-align: center;
+        padding: 20px;
+        margin: 50px;
+    }
+    .projects{
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       text-align: center;
+      
+    }
+    .projects img{
+        width: 300px;
+        height: 200px;
+        margin: 20px;
+       
+    }
+    h3{
+      align-items: center;
+        margin: 20px;
+    }
+    .ourclient{
+        justify-content: center;
+        align-items: center;
+        background-color: #E9EEF2;
+        padding: 20px;
+        height: 600px;
+        
+    }
+    h4{
+        font-size: 20px;
+       
+    }
+    .client1{
+        float: right;
+        margin: 50px;
+        padding: 30px;
+    }
+     .contact-container {
+         display: flex;
+        justify-content: center;
+          gap: 40px;
+                   
+   }
+   .form-group.double {
+     display: flex;
+     gap: 10px;
+     padding: 10px;
+   }
+  label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+  }
+    input, textarea {
+     width: 100%;
+     padding: 10px;
+     background-color: #f8f8f8;
+     border: 1px solid #ccc;
+               
+ }
+ .btnn {
+      background-color: #282059; 
+      padding: 10px;   
+      color: white; 
+      margin-top: -20px;  
+      border: none;
+      float: right;      
+  }
+ .contact-info { 
+     margin: 50px;
+     padding: 30px;
+       }
+footer{
+    background-color: #B8CDE2;
+    color:#000;
+    text-align: center;
+    padding: 50px;
+    font-size: 20px;
+    height: 200px;
+}
+footer a{
+    
+    color: black;
+   
+}
+ 
+    
+    
+    
